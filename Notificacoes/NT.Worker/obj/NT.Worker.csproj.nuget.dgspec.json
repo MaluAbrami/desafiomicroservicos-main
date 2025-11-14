@@ -1,0 +1,248 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Worker\\NT.Worker.csproj": {}
+  },
+  "projects": {
+    "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\NT.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\NT.Domain.csproj",
+        "projectName": "NT.Domain",
+        "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\NT.Domain.csproj",
+        "packagesPath": "C:\\Users\\mzam\\.nuget\\packages\\",
+        "outputPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mzam\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.408\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\NT.Repository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\NT.Repository.csproj",
+        "projectName": "NT.Repository",
+        "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\NT.Repository.csproj",
+        "packagesPath": "C:\\Users\\mzam\\.nuget\\packages\\",
+        "outputPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mzam\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {
+              "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\NT.Domain.csproj": {
+                "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Domain\\NT.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.408\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\NT.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\NT.Service.csproj",
+        "projectName": "NT.Service",
+        "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\NT.Service.csproj",
+        "packagesPath": "C:\\Users\\mzam\\.nuget\\packages\\",
+        "outputPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mzam\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {
+              "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\NT.Repository.csproj": {
+                "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Repository\\NT.Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "dependencies": {
+            "MailKit": {
+              "target": "Package",
+              "version": "[3.2.0, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[6.2.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.408\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Worker\\NT.Worker.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Worker\\NT.Worker.csproj",
+        "projectName": "NT.Worker",
+        "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Worker\\NT.Worker.csproj",
+        "packagesPath": "C:\\Users\\mzam\\.nuget\\packages\\",
+        "outputPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Worker\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mzam\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {
+              "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\NT.Service.csproj": {
+                "projectPath": "C:\\Malu_Pessoal\\desafiomicroservicos\\Notificacoes\\NT.Service\\NT.Service.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.408\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

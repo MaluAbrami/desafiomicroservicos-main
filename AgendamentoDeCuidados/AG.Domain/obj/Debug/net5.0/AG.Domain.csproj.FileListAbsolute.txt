@@ -1,0 +1,12 @@
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\bin\Debug\net5.0\AG.Domain.deps.json
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\bin\Debug\net5.0\AG.Domain.dll
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\bin\Debug\net5.0\ref\AG.Domain.dll
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\bin\Debug\net5.0\AG.Domain.pdb
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.csproj.AssemblyReference.cache
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.AssemblyInfoInputs.cache
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.AssemblyInfo.cs
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.csproj.CoreCompileInputs.cache
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.dll
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\ref\AG.Domain.dll
+C:\Malu_Pessoal\desafiomicroservicos\AgendamentoDeCuidados\AG.Domain\obj\Debug\net5.0\AG.Domain.pdb

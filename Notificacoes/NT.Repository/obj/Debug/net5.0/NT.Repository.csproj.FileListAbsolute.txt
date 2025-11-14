@@ -1,0 +1,13 @@
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\NT.Repository.deps.json
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\NT.Repository.dll
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\ref\NT.Repository.dll
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\NT.Repository.pdb
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\NT.Domain.dll
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\bin\Debug\net5.0\NT.Domain.pdb
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.csproj.AssemblyReference.cache
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.csproj.CoreCompileInputs.cache
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.csproj.CopyComplete
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.dll
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\ref\NT.Repository.dll
+C:\Malu_Pessoal\desafiomicroservicos\Notificacoes\NT.Repository\obj\Debug\net5.0\NT.Repository.pdb

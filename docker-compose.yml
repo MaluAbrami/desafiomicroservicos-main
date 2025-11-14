@@ -1,0 +1,98 @@
+services:
+  mysql_agendamentos:
+    image: mysql:8.0
+    container_name: mysql_agendamentos
+    environment:
+      MYSQL_ROOT_PASSWORD: root  
+      MYSQL_DATABASE: agendamentos_db       
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_agendamentos_data:/var/lib/mysql
+    restart: always
+    networks:
+      - minha-rede
+    
+  mysql_pet_service:
+    image: mysql:8.0
+    container_name: mysql_pet_service
+    environment:
+      MYSQL_ROOT_PASSWORD: root  
+      MYSQL_DATABASE: pet_service       
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_pet_service_data:/var/lib/mysql
+    restart: always
+    networks:
+      - minha-rede
+
+  petservice:
+    build:
+      context: ./PetService
+      dockerfile: Dockerfile
+    container_name: petservice_container
+    ports:
+      - "5000:5000"
+      - "5001:5001"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      - mysql_pet_service
+      - rabbitmq
+    restart: always
+    networks:
+      - minha-rede
+    
+  agendamento_api:
+    build:
+      context: ./AgendamentoDeCuidados
+      dockerfile: Dockerfile  
+    container_name: agendamento_api_container
+    ports:
+      - "5225:5225"  
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    depends_on:
+      - mysql_agendamentos
+      - rabbitmq
+      - petservice
+    restart: always
+    networks:
+      - minha-rede
+    command: ["wait-for-it", "rabbitmq:5672", "--", "dotnet", "AgendamentoDeCuidados.dll"]  # Aguarda o RabbitMQ estar pronto
+
+  notificacoes:
+    build:
+      context: ./Notificacoes
+      dockerfile: Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    restart: always
+    depends_on:
+      - rabbitmq
+      - agendamento_api
+    networks:
+      - minha-rede
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest
+    ports: 
+      - "15672:15672"
+      - "5672:5672"
+    networks:
+      - minha-rede
+
+volumes:
+  mysql_agendamentos_data:
+    driver: local
+  mysql_pet_service_data:
+    driver: local
+
+networks:
+  minha-rede:
+    driver: bridge

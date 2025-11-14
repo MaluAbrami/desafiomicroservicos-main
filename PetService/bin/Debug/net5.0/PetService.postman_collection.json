@@ -1,0 +1,282 @@
+{
+	"info": {
+		"_postman_id": "ed0ab49a-74ed-44ee-89eb-33cc1bf181a3",
+		"name": "PetService",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "36629993"
+	},
+	"item": [
+		{
+			"name": "SalvaRacasDeGatos",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Raca/gatos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Raca",
+						"gatos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SalvaRacasDeCachorros",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Raca/cachorros",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Raca",
+						"cachorros"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListaTodasRacas",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Raca",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Raca"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscaImagemPorRaca",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Raca/imagem/York Chocolate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Raca",
+						"imagem",
+						"York Chocolate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscaRacaNaApiExterna",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Raca/informaçõesExtras/York Chocolate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Raca",
+						"informaçõesExtras",
+						"York Chocolate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastraPet",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"Nome\": \"string\",\r\n    \"Especie\": \"string\",\r\n    \"Tutor\": \"string\",\r\n    \"EmailTutor\": \"string\",\r\n    \"Raca\": \"string\",\r\n    \"Idade\": 0,\r\n    \"Peso\": 0,\r\n    \"Cor\": \"string\",\r\n    \"Descricao\": \"string\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5001/api/Pet",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListaTodosPets",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/listAll",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"listAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscaPetPorEspecie",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/porEspecie/gato",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"porEspecie",
+						"gato"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscaPetPorRaca",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/porRaca/York Chocolate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"porRaca",
+						"York Chocolate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscaPetPorId",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AtualizaPet",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"Nome\": \"string\",\r\n    \"Especie\": \"string\",\r\n    \"Tutor\": \"string\",\r\n    \"EmailTutor\": \"string\",\r\n    \"Raca\": \"string\",\r\n    \"Idade\": 0,\r\n    \"Peso\": 0,\r\n    \"Cor\": \"string\",\r\n    \"Descricao\": \"string\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeletaPet",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5001/api/Pet/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5001",
+					"path": [
+						"api",
+						"Pet",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

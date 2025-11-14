@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "NT.Repository/1.0.0": {
+        "dependencies": {
+          "NT.Domain": "1.0.0"
+        },
+        "runtime": {
+          "NT.Repository.dll": {}
+        }
+      },
+      "NT.Domain/1.0.0": {
+        "runtime": {
+          "NT.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NT.Repository/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NT.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
